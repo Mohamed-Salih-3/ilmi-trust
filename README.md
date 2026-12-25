@@ -1,20 +1,81 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# ILMI Trust – Website
 
-# Run and deploy your AI Studio app
+A responsive website developed for ILMI Trust, designed to present the organization's identity, mission, activities, and information through a clean and accessible web experience.
 
-This contains everything you need to run your app locally.
+## Live Website
 
-View your app in AI Studio: https://ai.studio/apps/ba20ae0f-9d85-439c-b441-332be26dc291
+[Visit ILMI Trust](https://ilmi-trust.vercel.app/#home)
 
-## Run Locally
+## Features
 
-**Prerequisites:**  Node.js
+- Responsive website design
+- Clean and user-friendly interface
+- Organized content sections
+- Image-based visual presentation
+- Accessible navigation
+- Mobile-friendly layouts
+- Reusable frontend components
 
+## Technologies Used
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- **TypeScript** – Primary programming language
+- **JavaScript** – Additional scripting
+- **CSS** – Styling and responsive layouts
+- **HTML** – Web structure
+
+## Project Structure
+
+```text
+src/
+├── components/
+├── pages/
+├── assets/
+├── App.tsx
+├── main.tsx
+└── index.css
+```
+
+*Project structure is illustrative; adjust it to match the actual repository.*
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Mohamed-Salih-3/ilmi-trust.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd ilmi-trust
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## Project Purpose
+
+This project is part of my frontend development portfolio, demonstrating my experience working with TypeScript, responsive layouts, reusable components, and modern frontend development practices.
+
+## Author
+
+**Mohamed Salih**
+
+GitHub: [Mohamed-Salih-3](https://github.com/Mohamed-Salih-3)
